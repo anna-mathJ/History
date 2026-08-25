@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>임진왜란 3대첩 — 한산도 · 진주 · 행주 | 디지털 전시관</title>
+  <meta name="description" content="1592–1593년 임진왜란의 흐름을 바꾼 세 번의 승리 — 한산도대첩, 진주대첩, 행주대첩을 탐색하는 대학교 역사교육 인터랙티브 온라인 전시관">
+  <meta name="keywords" content="임진왜란, 한산도대첩, 진주대첩, 행주대첩, 이순신, 김시민, 권율, 역사교육, 디지털전시관">
+  <meta property="og:title" content="임진왜란 3대첩 디지털 전시관">
+  <meta property="og:description" content="1592–1593, 전쟁의 흐름을 바꾼 세 번의 승리를 탐색하는 인터랙티브 전시관">
+  <meta property="og:type" content="website">
+  <!-- Google Fonts 프리로드 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 앱 루트 — JavaScript가 렌더링 -->
+  <div id="app" role="main"></div>
+
+  <!-- 건너뛰기 링크 (접근성) -->
+  <a href="#app" class="skip-link" style="
+    position: absolute; top: -999px; left: -999px;
+    background: var(--gold); color: var(--ink);
+    padding: 0.5rem 1rem; border-radius: 4px; font-weight: 600;
+    z-index: 9999;
+  " onfocus="this.style.top='0';this.style.left='0';" onblur="this.style.top='-999px';this.style.left='-999px';">
+    본문 바로가기
+  </a>
+
+  <!-- 데이터 + 앱 스크립트 -->
+  <script src="js/battles.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
